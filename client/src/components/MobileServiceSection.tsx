@@ -1,5 +1,6 @@
 import { Truck, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import AnimatedMotor from "@/components/AnimatedMotor";
 import boatMotorImg from "@assets/Boat_Motor_1768693633233.png";
 
 export default function MobileServiceSection() {
@@ -15,13 +16,12 @@ export default function MobileServiceSection() {
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center text-[#ffffff]">
-            <div className="flex justify-center overflow-hidden">
-              <div className="w-[60%] overflow-hidden flex items-center justify-center">
-                <img 
-                  src={boatMotorImg} 
-                  alt="Professional outboard boat motor - BoatWizard service" 
-                  className="w-full h-auto drop-shadow-[0_0_15px_rgba(59,130,246,0.3)] object-cover" 
-                  style={{ margin: '-3px' }}
+            <div className="flex justify-center">
+              <div className="w-[60%] flex items-center justify-center">
+                <AnimatedMotor
+                  src={boatMotorImg}
+                  alt="Professional outboard boat motor - BoatWizard service"
+                  className="w-full h-auto drop-shadow-[0_0_15px_rgba(59,130,246,0.3)]"
                 />
               </div>
             </div>
