@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPath from "@assets/BoatWizardLogoNoTag-01.png";
+import AnimatedLogo from "@/components/AnimatedLogo";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -22,11 +22,7 @@ export default function Header() {
             <button 
               onClick={() => scrollToSection('home')}
             >
-              <img 
-                src={logoPath} 
-                alt="BoatWizard Logo" 
-                className="h-14 w-auto"
-              />
+              <AnimatedLogo className="h-14 w-auto max-w-full" />
             </button>
           </div>
           
